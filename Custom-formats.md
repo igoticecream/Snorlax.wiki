@@ -47,4 +47,10 @@
 - %MVP1P% : Shows pokemon fast attack power with leading zero. %MVP1P% -> 015
 - %MVP2P% : Shows pokemon charge attack power with leading zero. %MVP2P% -> 015  
 
+**Pokemon type**
+- %TYP1% : Shows pokemon first type. %TYP1% -> Normal
+- %TYP2% : Shows pokemon second type. %TYP2% -> Electric
+- %TYP1.#% : Trims pokemon first type by #. %TYP1.3% -> Nor
+- %TYP2.#% : Trims pokemon second type by #. %TYP2.3% -> Ele
+
 _Snorlax wont format other that the above commands. This means that you could add a '%' next to the Iv like this: %IV%% -> 6.7%_
