@@ -39,5 +39,6 @@
   - %MVP1P% : Shows pokemon fast attack power with leading zero. %MVP1P% -> 015
   - %MVP2P% : Shows pokemon charge attack power with leading zero. %MVP2P% -> 015
 
-Note: Snorlax wont format other that the above commands. This means that you could add a '%' next to the Iv like this: %IV%% -> 6.7%
 
+
+**_Snorlax wont format other that the above commands. This means that you could add a '%' next to the Iv like this: %IV%% -> 6.7%_**
