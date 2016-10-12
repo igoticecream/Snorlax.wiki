@@ -1,0 +1,1 @@
+_Snorlax wont format other that the above commands. This means that you could add a '%' next to the Iv like this: %IV%% -> 6.7%_
