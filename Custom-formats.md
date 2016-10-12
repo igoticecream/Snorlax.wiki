@@ -1,5 +1,3 @@
-## Custom formats
-
 - **Nickname**
   - %NICK% : Shows pokemon full name. %NICK% -> Snorlax
   - %NICK.#% : Trims pokemon name by #. %NICK.3% -> Sno
